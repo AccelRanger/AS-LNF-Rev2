@@ -8,7 +8,7 @@
 		(title "ASFALT")
 		(date "2026-09-10")
 		(rev "2")
-		(company "matej@accelsystems.xyz")
+		(company "matej@accel-systems.xyz")
 		(comment 1 "AccelSystems")
 	)
 	(lib_symbols
@@ -6610,9 +6610,9 @@
 		)
 		(uuid "d08fd343-bd6a-4699-9d99-729b5c4510a9")
 	)
-	(text "TODO: \nADD CRYSTAL FOR MCU ( 2560 )\nADD RESET BT FOR MCU ( 2560 )\nADD FOOTPRINT FOR MCU CRYSTAL\nADD FOOTPRINT FOR RESET C < CH340\nADD FOOTPRINT FOR USB-C PLUG\n\nADD I2C LINES\nADD BREAKOUT PINS\n"
+	(text "TODO: \nADD CRYSTAL FOR MCU ( 2560 )\nADD RESET BT FOR MCU ( 2560 )\nADD FOOTPRINT FOR MCU CRYSTAL\nADD FOOTPRINT FOR RESET C < CH340\nADD FOOTPRINT FOR USB-C PLUG\nFIX SCHEMATIC FOR USB-C\n\nADD I2C LINES\nADD BREAKOUT PINS\n"
 		(exclude_from_sim no)
-		(at 273.05 124.968 0)
+		(at 272.796 126.492 0)
 		(effects
 			(font
 				(size 3 3)

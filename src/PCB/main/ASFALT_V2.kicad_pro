@@ -648,7 +648,7 @@
         "uuid": "4268ada4-5e17-4fb0-9eda-27bb961f83c3"
       }
     ],
-    "used_designators": "STS1,#PWR3,#PWR10-65,D1,TX1,J1-4,R5-12,Y2,RS2-20,C4-12,U2,U4-14,SBT1,POWER_LED1,TP_GND1-2,STATUS_LED1-2,RX1,SW1\\-250ADC1,TP1,PWR1-2,JP1,RESET_SW1-2,M3,key2,DRV_J1,TP_MEEP1",
+    "used_designators": "R9,#PWR66-67,D1",
     "variants": []
   },
   "sheets": [
